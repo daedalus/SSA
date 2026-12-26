@@ -1,5 +1,7 @@
 # SparseAttention
 
+I, Darío Clavijo can only take credit for prompting several LLMs to make this piece of work.
+
 O(N·K) multi-head attention for PyTorch — a sparse drop-in replacement for
 dense scaled-dot-product attention. Combines a local window, a fixed set of
 global tokens, and content-based LSH routing into a single per-query
